@@ -1,2 +1,0 @@
-# MOJ
-Hello there
